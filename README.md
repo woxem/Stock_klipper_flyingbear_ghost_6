@@ -1,4 +1,3 @@
-# Stock_klipper_flyingbear_ghost_6
 
 # Klipper Config — FlyingBear Ghost 6 (MKS Nano4)
 
