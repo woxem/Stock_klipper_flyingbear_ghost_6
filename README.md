@@ -1,4 +1,6 @@
-# Stock_klipper_flyingbear_ghost_6# Klipper Config — FlyingBear Ghost 6 (MKS Nano4)
+# Stock_klipper_flyingbear_ghost_6#
+
+Klipper Config — FlyingBear Ghost 6 (MKS Nano4)
 
 Базовая конфигурация прошивки **Klipper** для стокового 3D-принтера **FlyingBear Ghost 6** на материнской плате **MKS Nano4 (Robin Nano v4 / STM32F407)** при управлении с хоста (включая **KlipperPhone** на базе Xiaomi Redmi Note 4X `mido` / postmarketOS).
 
