@@ -52,6 +52,11 @@ make
 * **Способ 2 — напрямую по USB (режим DFU):**
   Остановите службу Klipper на хосте, замкните перемычку `BOOT0` на плате и выполните:
   ```bash
+  cd ~/klipper
+  make flash FLASH_DEVICE=0483:df11
+  ```
+  или вот так
+  ```bash
   sudo rc-service klipper stop   # Для postmarketOS / OpenRC (или sudo service klipper stop для systemd)
   sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000:leave -D ~/klipper/out/klipper.bin
   sudo rc-service klipper start
